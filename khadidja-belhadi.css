@@ -1,0 +1,481 @@
+body {
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background: #e7f0e4; /* light green */
+  margin-bottom: 5%;
+  align-items: center;
+  padding-top: 36%;
+  width: 100%
+}
+
+.card {
+   width: 100%;
+   border-radius: 35px;
+  padding: 20px 40px;
+ box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background: #f7f2e8;
+  border-color:#fbe8c0;
+  border-width: 1px;
+  border-style: solid;
+  margin-bottom: 1%;
+  align-items: center;
+}
+
+.card .c1 {
+	text-align: center;
+    font: size 26px;
+    color: #383b3d;
+    margin-top: 0%;
+    margin-bottom: 10px;
+}
+
+.card .c2 {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 33px;
+    margin-bottom: 0%;
+    color: rgb(160, 105, 81);
+}
+
+.card .slash {
+    border: none;
+    border-top: 2px dashed #d2906f;
+    margin: 10px 0;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 300px;
+  overflow: hidden;
+  transition: height 0.3s ease;
+  width: 100%;
+
+}
+header img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+header.shrink {
+    height: 80px;
+}
+
+nav a  {
+  margin: 10px ;
+  text-align: center;
+  padding: 30px 50px;
+  background: #ffffff;
+  font-weight: bold;
+  border-radius: 999px;
+  transition: 0.3s;
+  color: black;
+}
+.navpill {
+  background: #f7f2e8;
+    border-radius: 999px;
+    margin: auto;
+ padding: 20px 40px;
+  gap: 0%;
+  margin-top: 5%;
+  margin-bottom: 3%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+display: flex;
+  width: 100%;
+  border-color:#fbe8c0;
+  border-width: 1px;
+  border-style: solid;
+
+    
+}
+.navpill .home {
+    background-color: #ffecc6;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    padding: 10px 25px;
+    text-align: center;
+    width: 20%;
+
+}
+.navpill .ingredients {
+    background-color: #e7f0e4;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    padding: 10px 25px;
+    text-align: center;
+    width: 20%;
+}
+body.dark {
+  background: #121212;
+  color: f1f1f1;
+}
+.navpill .directions {
+    background-color: #e7f0e4;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    padding: 10px 25px;
+    text-align: center;
+    width: 20%;
+}
+
+.navpill .theme {
+  width: 20%;
+  align-items: center;
+  margin: 10px ;
+  text-align: center;
+  padding: 30px 50px;
+  background: #ffffff;
+  font-weight: bold;
+  border-radius: 999px;
+  transition: 0.3s;
+  font-weight: bold;
+  background-color: #c3c3c3;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  padding: 10px 25px;
+  text-align: center;
+}
+
+.navpill a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+.fixed-img {
+  position: fixed;
+  top: 70px;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  z-index: -1;
+}
+.info {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pill {
+  background: #e2d5c3;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+.ingredients {
+  display: flex;
+  gap: 20px;
+}
+@media (min-width: 701px){
+  .caca .container {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+@media (max-width: 700px) {
+  .caca .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+h2, h3 {
+  margin-bottom: 10px;
+}
+
+main {
+  padding-top: 260px; /* space for fixed image */
+}
+ /* STAR */
+.five-pointed-star {
+ --star-color:orange;
+ margin: 0em auto;
+ font-size:0.5em;
+ vertical-align: middle;
+ position: relative;
+ display: inline-block;
+ width: 0px;
+ height: 0px;
+ border-right: 1em solid transparent;
+ border-bottom: 0.7em solid var(--star-color);
+ border-left: 1em solid transparent;
+ transform: rotate(35deg);
+}
+.five-pointed-star:before {
+ border-bottom: 0.8em solid var(--star-color);
+ border-left: 0.3em solid transparent;
+ border-right: 0.3em solid transparent;
+ position: absolute;
+ height: 0;
+ width: 0;
+ top: -0.45em;
+ left: -0.65em;
+ display: block;
+ content:"";
+ transform: rotate(-35deg);
+}
+.five-pointed-star:after {
+ position: absolute;
+ display: block;
+ top: 0.03em;
+ left: -1.05em;
+ width: 0;
+ height: 0;
+ border-right: 1em solid transparent;
+ border-bottom: 0.7em solid var(--star-color);
+ border-left: 1em solid transparent;
+ transform: rotate(-70deg);
+ content:"";
+}
+.price {
+  padding-bottom: 0%;
+  width: 100%;
+  border-radius: 35px;
+  padding: 20px 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background: #f7f2e8;
+  border-color:#fbe8c0;
+  gap: 0%;
+  margin-top: 0%;
+  margin-bottom: 3%;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.price .c1 {
+  font-weight: bolder;
+  font-size: x-large;
+  text-align: left;
+}
+.price .pillbx {
+  font-weight: bolder;
+  text-align: end;
+  background: #e2d5c3;
+  padding: 8px 12px;
+  border-radius: 20px;
+  text-align: right;
+  
+}
+.price .pillbx .pill2 {
+  background: #faf4eb;
+  padding: 4px 8px;
+  border-radius: 20px;
+
+}
+.price .pill3 {
+  text-align: left;
+  margin-top: 1000px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: #e2d5c3;
+}
+.price .slash {
+    border: none;
+    border-top: 2px dashed #d2906f;
+    margin-top: 10px;
+    margin-bottom: 22px;
+}
+.price .TotalPrice{
+  font-size:x-large;
+  font-weight:900;
+  margin-top: 22px;
+  margin-bottom: 0%;
+}
+.caca {
+  padding-bottom: 0%;
+  width: 100%;
+  border-radius: 35px;
+  padding: 20px 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background: #f7f2e8;
+  border-color:#fbe8c0;
+  gap: 0%;
+  margin-top: 0%;
+  margin-bottom: 3%;
+  border-width: 1px;
+  border-style: solid;
+  
+}
+.caca .slash {
+  border: none;
+    border-top: 2px dashed #d2906f;
+    margin-top: 15px;
+    margin-bottom: 22px;
+}
+.caca .container {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  background: #fffaf2;
+   margin:auto;
+   width: 90%;
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
+  align-items: center;
+  
+
+}
+.caca .dough {
+margin-right: 5%;
+  margin-left: 0%;
+padding: 20px;
+  border-radius: 20px;
+  background: #faf4eb;
+  margin:auto;
+  border-color:#fbe8c0;
+  border-width: 1px;
+  flex: 1;
+  box-sizing: border-box;
+  border-style: solid;
+  box-shadow: 0 4px 10px rgba(86, 86, 86, 0.1);
+}
+.caca .spices {
+  flex: 1;
+  box-sizing: border-box;
+  margin-right: 5%;
+  margin-left: 0%;
+padding: 20px;
+  border-radius: 20px;
+  background: #faf4eb;
+  margin:auto;
+  border-color:#fbe8c0;
+  border-width: 1px;
+  border-style: solid;
+  box-shadow: 0 4px 10px rgba(86, 86, 86, 0.1);
+}
+
+.caca .spices .slash{
+ border-style: solid;
+    border-width: 1px;
+    border-color: #f5ebdd;
+    margin: 10px 0;
+    
+}
+.caca .dough .minibox {
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: #e2d5c3;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.caca .dough .slash{
+    border-style: solid;
+    border-width: 1px;
+    border-color: #f5ebdd;
+    margin: 10px 0;
+}
+.caca .spices .minibox {
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: #e2d5c3;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+/* --- Dark Mode Overrides --- */
+
+/* Base body dark styles */
+/* --- Dark Mode Overrides --- */
+
+/* Base body dark styles */
+body.dark {
+    background-color: #1a1a1a;
+    color: #f1f1f1;
+}
+
+/* Update all card-like sections */
+body.dark .card, 
+body.dark .price, 
+body.dark .caca {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #f1f1f1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Update the inner ingredient boxes */
+body.dark .caca .dough, 
+body.dark .caca .spices,
+body.dark .caca .container {
+    background-color: #3d3d3d;
+    border-color: #555;
+    color: #f1f1f1;
+}
+
+/* Update the navigation bar */
+body.dark .navpill {
+    background-color: #2d2d2d;
+    border-color: #444;
+}
+
+/* Update the links and buttons inside the nav */
+body.dark .navpill a, 
+body.dark .navpill .theme {
+    background-color: #444;
+    color: #ffffff;
+}
+
+/* Specifically change the active/highlighted nav buttons */
+body.dark .navpill .home {
+    background-color: #6d4c41; /* Darker gingerbread brown */
+}
+
+body.dark .navpill .ingredients,
+body.dark .navpill .directions {
+    background-color: #388e3c; /* Darker foliage green */
+    color: white;
+}
+
+/* Update text colors for readability */
+body.dark .card .c1, 
+body.dark .price .c1,
+body.dark h2, 
+body.dark h3 {
+    color: #ffcc80; /* Light orange/ginger color */
+}
+
+body.dark .card .c2 {
+    color: #d7ccc8;
+}
+
+/* Update the "pills" and small boxes */
+body.dark .pillbx,
+body.dark .pill3,
+body.dark .minibox {
+    background-color: #5d4037;
+    color: #fff;
+}
+
+/* Update the dashed lines */
+body.dark .slash {
+    border-top: 2px dashed #6d4c41;
+}
+/* Update all card-like sections */
+
+/* Specifically target miniboxes inside both dough and spices in dark mode */
+body.dark .caca .dough .minibox, 
+body.dark .caca .spices .minibox {
+    background-color: #5d4037 !important; /* Dark brown */
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Also target the inner span if it has a different color */
+body.dark .minibox span {
+    color: #ffffff;
+}
+#instructions {
+  padding: 20px 40px;
+  margin: 5px 5px;
+  border-radius: 20px;
+  background: #fffaf2;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-color:#fbe8c0;
+  border-width: 1px;
+  border-style: solid;
+  width: 100%;
+  margin-top: 0%;
+  padding-bottom: 3%;
+}
+body.dark #instructions{
+   background-color: #2d2d2d;
+    border-color: #444;
+  
+}
